@@ -1,0 +1,209 @@
+@import "./styles/layout.css";
+@import "./styles/components.css";
+@import "./styles/pages.css";
+@import "./styles/auth.css";
+
+#root {
+    isolation: isolate;
+}
+
+.page {
+    animation: page-appear 180ms ease-out;
+}
+
+@keyframes page-appear {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.content-card,
+.metric-card,
+.chart-card,
+.performance-card {
+    overflow-wrap: anywhere;
+}
+
+.data-table td > .btn {
+    vertical-align: middle;
+}
+
+.data-table td > .status-badge,
+.data-table td > .priority-badge {
+    vertical-align: middle;
+}
+
+.table-container:focus-within {
+    border-color: #9cb5d2;
+}
+
+.sidebar a:focus-visible,
+.sidebar button:focus-visible {
+    outline: 2px solid #92c4ff;
+    outline-offset: 2px;
+}
+
+.notification-tab:hover {
+    color: #24568c;
+}
+
+.password-toggle:focus-visible {
+    border-radius: 3px;
+}
+
+.auth-form-section {
+    overflow-x: hidden;
+}
+
+[data-density="compact"] .card-heading {
+    margin-bottom: 16px;
+}
+
+[data-density="compact"] .chart-card {
+    padding: 16px;
+}
+
+[data-density="compact"] .dashboard-banner {
+    min-height: 120px;
+    padding: 22px;
+}
+
+[data-density="compact"] .metrics-grid,
+[data-density="compact"] .chart-grid {
+    gap: 12px;
+}
+
+[data-density="compact"] .category-item {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+[data-density="compact"] .detail-item {
+    padding-top: 9px;
+    padding-bottom: 9px;
+}
+
+[data-density="compact"] .history-entry {
+    padding-bottom: 16px;
+}
+
+@media (max-width: 850px) {
+    .auth-visual-content h1 br {
+        display: initial;
+    }
+}
+
+@media (min-width: 1600px) {
+    .metrics-grid {
+        grid-template-columns:
+            repeat(6, minmax(0, 1fr));
+    }
+
+    .metric-card {
+        min-height: 155px;
+    }
+
+    .main-content {
+        padding: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-actions .btn {
+        white-space: normal;
+    }
+
+    .category-confirmation .btn {
+        white-space: normal;
+    }
+
+    .ticket-reference {
+        overflow-wrap: anywhere;
+    }
+
+    .incident-summary-badges {
+        flex-wrap: wrap;
+    }
+}
+
+@media print {
+    .sidebar,
+    .app-header,
+    .app-footer,
+    .sidebar-overlay,
+    .page-actions,
+    .filter-card,
+    .pagination,
+    .form-actions,
+    .btn,
+    .skip-link {
+        display: none !important;
+    }
+
+    .main-wrapper {
+        margin-left: 0;
+    }
+
+    .main-content {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+    }
+
+    .app-layout {
+        background: #ffffff;
+    }
+
+    .page {
+        display: block;
+        animation: none;
+    }
+
+    .page > * {
+        margin-bottom: 15px;
+    }
+
+    .content-card,
+    .chart-card,
+    .metric-card,
+    .performance-card {
+        break-inside: avoid;
+    }
+
+    .table-container {
+        overflow: visible;
+    }
+
+    .data-table {
+        min-width: 0;
+        font-size: 10px;
+    }
+
+    .data-table th,
+    .data-table td {
+        padding: 7px;
+    }
+
+    .dashboard-banner {
+        background: #eaf0f8;
+        color: #26384d;
+    }
+
+    .dashboard-banner h2,
+    .dashboard-banner p,
+    .dashboard-banner-label,
+    .dashboard-banner-role span,
+    .dashboard-banner-role strong {
+        color: #26384d;
+    }
+
+    .dashboard-banner::after {
+        display: none;
+    }
+}
