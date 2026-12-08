@@ -1,0 +1,174 @@
+{
+  "users": [
+    {
+      "_id": {
+        "$oid": "6b1024a8d50a54596a2fe91f"
+      },
+      "email": "2501@stmarys.admin",
+      "createdAt": {
+        "$date": {
+          "$numberLong": "1796220072564"
+        }
+      },
+      "department": "IT Services",
+      "fullName": "Daniel Morgan",
+      "isActive": true,
+      "password": "$2b$12$VateOItVqnD/5rAT1n1RIOhiIuJXxLkWZ2Zbd1LEX.fc7tIvMsnk6",
+      "phone": "",
+      "role": "admin",
+      "updatedAt": {
+        "$date": {
+          "$numberLong": "1796220072564"
+        }
+      }
+    }
+  ],
+  "categories": [
+    {
+      "_id": {
+        "$oid": "6b09b881d50a54596a2f98fc"
+      },
+      "name": "Network & Wi-Fi",
+      "createdAt": {
+        "$date": {
+          "$numberLong": "1795799169824"
+        }
+      },
+      "description": "Internet connectivity and campus network issues",
+      "isActive": true,
+      "updatedAt": {
+        "$date": {
+          "$numberLong": "1796220072602"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "6b09b881d50a54596a2f98fe"
+      },
+      "name": "Hardware",
+      "createdAt": {
+        "$date": {
+          "$numberLong": "1795799169839"
+        }
+      },
+      "description": "Computers, monitors and physical equipment",
+      "isActive": true,
+      "updatedAt": {
+        "$date": {
+          "$numberLong": "1796220072631"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "6b09b881d50a54596a2f9900"
+      },
+      "name": "Software",
+      "createdAt": {
+        "$date": {
+          "$numberLong": "1795799169842"
+        }
+      },
+      "description": "Application installation and software errors",
+      "isActive": true,
+      "updatedAt": {
+        "$date": {
+          "$numberLong": "1796220072639"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "6b09b881d50a54596a2f9902"
+      },
+      "name": "Account Access",
+      "createdAt": {
+        "$date": {
+          "$numberLong": "1795799169844"
+        }
+      },
+      "description": "Login, password and account access problems",
+      "isActive": true,
+      "updatedAt": {
+        "$date": {
+          "$numberLong": "1796220072641"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "6b09b881d50a54596a2f9904"
+      },
+      "name": "Printing",
+      "createdAt": {
+        "$date": {
+          "$numberLong": "1795799169852"
+        }
+      },
+      "description": "Printers, scanners and printing services",
+      "isActive": true,
+      "updatedAt": {
+        "$date": {
+          "$numberLong": "1796220072644"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "6b09b881d50a54596a2f9906"
+      },
+      "name": "Learning Systems",
+      "createdAt": {
+        "$date": {
+          "$numberLong": "1795799169857"
+        }
+      },
+      "description": "Moodle and online learning platforms",
+      "isActive": true,
+      "updatedAt": {
+        "$date": {
+          "$numberLong": "1796220072647"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "6b09b881d50a54596a2f9908"
+      },
+      "name": "Cybersecurity",
+      "createdAt": {
+        "$date": {
+          "$numberLong": "1795799169859"
+        }
+      },
+      "description": "Suspicious emails and security incidents",
+      "isActive": true,
+      "updatedAt": {
+        "$date": {
+          "$numberLong": "1796220072649"
+        }
+      }
+    },
+    {
+      "_id": {
+        "$oid": "6b09b881d50a54596a2f990a"
+      },
+      "name": "Other",
+      "createdAt": {
+        "$date": {
+          "$numberLong": "1795799169862"
+        }
+      },
+      "description": "General IT support requests",
+      "isActive": true,
+      "updatedAt": {
+        "$date": {
+          "$numberLong": "1796220072656"
+        }
+      }
+    }
+  ],
+  "incidents": [],
+  "notifications": []
+}
